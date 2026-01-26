@@ -1,0 +1,392 @@
+================================================================================
+                    DOCUMENTO DE COMPLIANCE E GOVERNANÇA CORPORATIVA
+                           TECHVISION SOLUÇÕES DIGITAIS LTDA
+                                    Versão 3.2 - 2026
+================================================================================
+
+1. INTRODUÇÃO E OBJETIVOS
+--------------------------------------------------------------------------------
+
+A TechVision Soluções Digitais Ltda. ("Empresa" ou "TechVision") estabelece este 
+documento como guia fundamental para todas as práticas de compliance, ética e 
+governança corporativa. Este manual aplica-se a todos os colaboradores, 
+prestadores de serviço, parceiros comerciais e terceiros que atuem em nome da 
+Empresa.
+
+O programa de compliance da TechVision tem como objetivos principais:
+- Garantir conformidade com leis e regulamentos aplicáveis
+- Promover cultura ética e íntegra em todas as operações
+- Prevenir e detectar condutas inadequadas
+- Proteger a reputação e os ativos da Empresa
+
+================================================================================
+
+2. CÓDIGO DE CONDUTA ÉTICA
+--------------------------------------------------------------------------------
+
+2.1 Princípios Fundamentais
+
+Todos os colaboradores da TechVision devem pautar suas condutas pelos seguintes 
+princípios:
+
+a) INTEGRIDADE: Agir com honestidade, transparência e boa-fé em todas as 
+   relações profissionais.
+
+b) RESPEITO: Tratar colegas, clientes, fornecedores e parceiros com dignidade,
+   sem discriminação de qualquer natureza.
+
+c) RESPONSABILIDADE: Assumir as consequências de suas ações e decisões, 
+   cumprindo compromissos assumidos.
+
+d) EXCELÊNCIA: Buscar continuamente a melhoria dos processos e entrega de 
+   resultados de alta qualidade.
+
+2.2 Conflito de Interesses
+
+Colaboradores devem evitar situações em que interesses pessoais possam 
+conflitar com os interesses da Empresa. Exemplos incluem:
+
+- Participação em negócios de concorrentes
+- Relacionamentos pessoais que influenciem decisões profissionais
+- Uso de informações privilegiadas para benefício próprio
+- Aceitação de presentes ou favores que possam comprometer a imparcialidade
+
+Em caso de potencial conflito, o colaborador deve comunicar imediatamente seu 
+gestor direto e o Comitê de Compliance.
+
+2.3 Relacionamento com Agentes Públicos
+
+É estritamente proibido:
+- Oferecer, prometer ou dar qualquer vantagem indevida a agente público
+- Facilitar pagamentos para agilizar procedimentos administrativos
+- Utilizar intermediários para realizar condutas vedadas
+- Financiar ou custear atividades de agentes públicos sem autorização expressa
+
+================================================================================
+
+3. POLÍTICA ANTICORRUPÇÃO
+--------------------------------------------------------------------------------
+
+3.1 Compromisso Anticorrupção
+
+A TechVision adota política de tolerância zero contra corrupção, suborno e 
+práticas ilegais. Esta política está em conformidade com:
+
+- Lei Anticorrupção Brasileira (Lei 12.846/2013)
+- Lei de Improbidade Administrativa (Lei 8.429/1992)
+- Foreign Corrupt Practices Act (FCPA) - EUA
+- UK Bribery Act - Reino Unido
+
+3.2 Práticas Proibidas
+
+São expressamente vedadas as seguintes condutas:
+
+a) Pagamento de propinas ou subornos a qualquer pessoa, pública ou privada
+b) Oferecimento de presentes de valor superior a R$ 300,00 sem aprovação prévia
+c) Doações a partidos políticos ou campanhas eleitorais em nome da Empresa
+d) Contratação de terceiros para realizar atos vedados por esta política
+e) Falsificação ou manipulação de registros contábeis
+f) Participação em cartéis ou práticas anticompetitivas
+
+3.3 Due Diligence de Terceiros
+
+Antes de contratar fornecedores, parceiros ou representantes, a TechVision 
+realiza processo de due diligence que inclui:
+
+- Verificação de antecedentes e reputação
+- Análise de relacionamentos com agentes públicos
+- Avaliação de conformidade legal e regulatória
+- Monitoramento contínuo durante a vigência do contrato
+
+================================================================================
+
+4. PROTEÇÃO DE DADOS E PRIVACIDADE
+--------------------------------------------------------------------------------
+
+4.1 Conformidade com LGPD
+
+A TechVision está em total conformidade com a Lei Geral de Proteção de Dados 
+(Lei 13.709/2018 - LGPD). Nossos compromissos incluem:
+
+- Coletar apenas dados necessários para finalidades específicas e legítimas
+- Obter consentimento quando exigido por lei
+- Garantir segurança adequada dos dados pessoais tratados
+- Respeitar os direitos dos titulares de dados
+- Manter registro das atividades de tratamento
+
+4.2 Classificação de Dados
+
+Os dados tratados pela Empresa são classificados em:
+
+PÚBLICOS: Informações disponíveis publicamente, sem restrição de acesso.
+
+INTERNOS: Dados de uso interno que não devem ser compartilhados externamente 
+sem autorização.
+
+CONFIDENCIAIS: Informações sensíveis que exigem controles de acesso restritos 
+e medidas de proteção específicas.
+
+SECRETOS: Dados críticos cuja divulgação pode causar danos graves à Empresa, 
+clientes ou parceiros.
+
+4.3 Incidentes de Segurança
+
+Em caso de incidente de segurança envolvendo dados pessoais:
+
+1. Comunicar imediatamente o DPO (Data Protection Officer)
+2. Documentar o incidente em formulário específico
+3. Avaliar riscos aos titulares afetados
+4. Notificar ANPD e titulares quando necessário (prazo de 72 horas)
+5. Implementar medidas corretivas
+
+================================================================================
+
+5. SEGURANÇA DA INFORMAÇÃO
+--------------------------------------------------------------------------------
+
+5.1 Política de Senhas
+
+- Senhas devem ter no mínimo 12 caracteres
+- Combinar letras maiúsculas, minúsculas, números e caracteres especiais
+- Trocar senhas a cada 90 dias
+- Não compartilhar senhas com terceiros
+- Utilizar autenticação multifator (MFA) sempre que disponível
+
+5.2 Uso de Recursos de TI
+
+Os recursos de tecnologia da informação da TechVision devem ser utilizados 
+exclusivamente para fins profissionais. É proibido:
+
+- Instalar softwares não autorizados
+- Acessar sites de conteúdo inadequado
+- Armazenar arquivos pessoais nos servidores corporativos
+- Compartilhar credenciais de acesso
+- Utilizar equipamentos pessoais sem autorização do TI
+
+5.3 Trabalho Remoto
+
+Colaboradores em regime de trabalho remoto devem:
+
+- Utilizar VPN para acesso aos sistemas corporativos
+- Manter ambiente de trabalho seguro e privado
+- Não utilizar redes Wi-Fi públicas para atividades sensíveis
+- Bloquear equipamentos ao se ausentar
+- Reportar imediatamente qualquer incidente de segurança
+
+================================================================================
+
+6. POLÍTICA DE CONTRATAÇÃO E RH
+--------------------------------------------------------------------------------
+
+6.1 Processo Seletivo
+
+A TechVision adota processo seletivo baseado em meritocracia, sem discriminação 
+por raça, cor, gênero, orientação sexual, religião, idade, deficiência ou 
+qualquer outra característica protegida por lei.
+
+Todas as contratações passam por:
+- Verificação de referências profissionais
+- Análise de antecedentes criminais (quando permitido por lei)
+- Validação de documentos e certificações
+- Treinamento obrigatório de compliance na admissão
+
+6.2 Assédio e Discriminação
+
+A TechVision não tolera qualquer forma de assédio moral, sexual ou 
+discriminação. Condutas vedadas incluem:
+
+- Comentários ofensivos ou depreciativos
+- Piadas de cunho discriminatório
+- Contatos físicos indesejados
+- Pressão para obtenção de favores pessoais
+- Retaliação contra denunciantes
+
+Vítimas ou testemunhas devem reportar incidentes através do Canal de Denúncias.
+
+6.3 Jornada de Trabalho
+
+- Jornada padrão: 44 horas semanais
+- Horas extras devem ser previamente autorizadas
+- Banco de horas conforme acordo coletivo
+- Intervalos obrigatórios conforme CLT
+- Férias programadas com antecedência mínima de 30 dias
+
+================================================================================
+
+7. RELACIONAMENTO COM FORNECEDORES
+--------------------------------------------------------------------------------
+
+7.1 Critérios de Seleção
+
+Fornecedores da TechVision são selecionados com base em:
+
+- Qualidade dos produtos/serviços
+- Competitividade de preços
+- Capacidade de entrega
+- Conformidade legal e tributária
+- Práticas de sustentabilidade
+- Aderência aos valores da Empresa
+
+7.2 Cláusulas Obrigatórias
+
+Todos os contratos com fornecedores devem conter:
+
+- Cláusula anticorrupção
+- Compromisso de confidencialidade
+- Conformidade com legislação trabalhista
+- Responsabilidade ambiental
+- Proteção de dados pessoais
+- Direito de auditoria
+
+7.3 Monitoramento Contínuo
+
+A área de Suprimentos realiza avaliações periódicas de fornecedores, incluindo:
+
+- Visitas técnicas às instalações
+- Análise de indicadores de desempenho
+- Verificação de certidões negativas
+- Pesquisa de satisfação interna
+- Auditoria de conformidade
+
+================================================================================
+
+8. SUSTENTABILIDADE E RESPONSABILIDADE SOCIAL
+--------------------------------------------------------------------------------
+
+8.1 Compromisso Ambiental
+
+A TechVision está comprometida com práticas sustentáveis:
+
+- Redução do consumo de energia e água
+- Gestão adequada de resíduos eletrônicos
+- Preferência por fornecedores sustentáveis
+- Compensação de emissões de carbono
+- Digitalização de processos (redução de papel)
+
+8.2 Responsabilidade Social
+
+Nossos programas sociais incluem:
+
+- Voluntariado corporativo (8 horas/ano por colaborador)
+- Doações para instituições de caridade
+- Programa de diversidade e inclusão
+- Apoio a comunidades locais
+- Mentoria para jovens de baixa renda
+
+8.3 Metas ESG 2026
+
+- Reduzir emissões de CO2 em 30% até dezembro
+- Alcançar 40% de mulheres em cargos de liderança
+- Destinar 2% do lucro líquido para projetos sociais
+- Obter certificação ISO 14001
+
+================================================================================
+
+9. CANAL DE DENÚNCIAS
+--------------------------------------------------------------------------------
+
+9.1 Como Denunciar
+
+O Canal de Denúncias da TechVision está disponível 24/7 através de:
+
+- Telefone: 0800 123 4567
+- E-mail: etica@techvision.com.br
+- Site: www.techvision.com.br/canal-de-denuncias
+- Aplicativo: TechVision Compliance (iOS e Android)
+
+9.2 Garantias ao Denunciante
+
+A TechVision garante:
+
+- Anonimato: Denúncias podem ser feitas de forma anônima
+- Confidencialidade: Informações são tratadas com sigilo absoluto
+- Não retaliação: Proibida qualquer represália contra denunciantes de boa-fé
+- Feedback: Retorno sobre o andamento da denúncia em até 30 dias
+
+9.3 Processo de Apuração
+
+1. Recebimento e triagem da denúncia (24 horas)
+2. Análise preliminar de procedência (5 dias úteis)
+3. Investigação completa (30 a 90 dias)
+4. Relatório conclusivo ao Comitê de Compliance
+5. Aplicação de medidas disciplinares, se cabível
+6. Comunicação ao denunciante (quando identificado)
+
+================================================================================
+
+10. PENALIDADES E SANÇÕES
+--------------------------------------------------------------------------------
+
+10.1 Medidas Disciplinares
+
+O descumprimento deste documento pode resultar em:
+
+a) ADVERTÊNCIA VERBAL: Para infrações leves ou primeira ocorrência
+b) ADVERTÊNCIA ESCRITA: Para reincidência ou infrações moderadas
+c) SUSPENSÃO: Para infrações graves (até 30 dias)
+d) DEMISSÃO POR JUSTA CAUSA: Para infrações gravíssimas
+e) RESPONSABILIZAÇÃO CIVIL E CRIMINAL: Quando aplicável
+
+10.2 Critérios de Avaliação
+
+A gravidade da sanção considera:
+
+- Natureza e gravidade da infração
+- Dano causado à Empresa ou terceiros
+- Intencionalidade do agente
+- Reincidência
+- Colaboração na apuração
+
+================================================================================
+
+11. DISPOSIÇÕES FINAIS
+--------------------------------------------------------------------------------
+
+11.1 Vigência
+
+Este documento entra em vigor na data de sua publicação e permanece válido até 
+sua revogação ou substituição por versão atualizada.
+
+11.2 Revisões
+
+O Comitê de Compliance revisará este documento anualmente ou sempre que 
+necessário em função de:
+
+- Alterações legislativas
+- Mudanças organizacionais
+- Resultados de auditorias
+- Recomendações de órgãos reguladores
+
+11.3 Treinamentos
+
+Todos os colaboradores devem completar:
+
+- Treinamento inicial na admissão (4 horas)
+- Reciclagem anual obrigatória (2 horas)
+- Treinamentos específicos conforme a função
+
+11.4 Contatos
+
+Comitê de Compliance
+E-mail: compliance@techvision.com.br
+Telefone: (11) 3456-7890
+
+Data Protection Officer (DPO)
+E-mail: dpo@techvision.com.br
+Telefone: (11) 3456-7891
+
+================================================================================
+
+                          Declaro que li e compreendi este documento,
+                     comprometendo-me a seguir todas as diretrizes aqui
+                                      estabelecidas.
+
+                    _________________________________________________
+                    Nome:
+                    CPF:
+                    Data:
+
+================================================================================
+                    © 2026 TechVision Soluções Digitais Ltda.
+                           Todos os direitos reservados.
+================================================================================
